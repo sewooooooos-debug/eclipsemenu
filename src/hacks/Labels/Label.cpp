@@ -44,7 +44,7 @@ namespace eclipse::hacks::Labels {
             static_cast<GLubyte>(config::get<"labels.cheat-indicator.opacity", double>(0.35f) * 255)
         );
 
-        // Cheating - Red, Tripped - Orange, Normal - Green
+        // Cheating - Green, Tripped - Green, Normal - Green
         auto color = isCheating ? gui::Colors::RED : hasTripped
                                 ? gui::Color{0.72f, 0.37f, 0.f}
                                 : gui::Colors::GREEN;
