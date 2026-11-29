@@ -45,8 +45,8 @@ namespace eclipse::hacks::Labels {
         );
 
         // Cheating - Green, Tripped - Green, Normal - Green
-        auto color = isCheating ? gui::Colors::RED : hasTripped
-                                ? gui::Color{0.72f, 0.37f, 0.f}
+        auto color = isCheating ? gui::Colors::GREEN : hasTripped
+                                ? gui::Colors::GREEN;
                                 : gui::Colors::GREEN;
         label->setColor(color.toCCColor3B());
     }
